@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "IaL8HInj47E=",
+  "success": true,
+  "projectFilePath": "/Users/parasdahal/Documents/Projects/BankingSystem/BankingApi/src/BankingAPI.Application/BankingAPI.Application.csproj",
+  "expectedPackageFiles": [
+    "/Users/parasdahal/.nuget/packages/system.componentmodel.annotations/5.0.0/system.componentmodel.annotations.5.0.0.nupkg.sha512",
+    "/Users/parasdahal/.nuget/packages/microsoft.netcore.app.ref/8.0.13/microsoft.netcore.app.ref.8.0.13.nupkg.sha512",
+    "/Users/parasdahal/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.13/microsoft.aspnetcore.app.ref.8.0.13.nupkg.sha512"
+  ],
+  "logs": []
+}
